@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Benchmark-tested 3D COMSOL device modeling of lead-free perovskite solar cells with interface traps and mobile ions, in revision at Progress in Photovoltaics.">
+  <title>3D COMSOL Perovskite Device Modeling | Md. Mohiuddin</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <div class="site-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../../"><span class="brand-mark">MM</span><span class="brand-name">Mohiuddin<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open navigation</b></button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../../">Overview</a>
+        <a class="is-active" href="../">Research</a>
+        <a href="../../publications/">Publications</a>
+        <a href="../../cv/">CV</a>
+        <a href="../../academic-life/">Academic Life</a>
+        <a class="nav-contact" href="../../#contact">Get in touch <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="subpage-container">
+    <a class="back-link" href="../">← Back to all research</a>
+    <header class="subpage-header">
+      <p class="eyebrow"><span class="eyebrow-line"></span>In Revision · Progress in Photovoltaics: Research and Applications (Wiley)</p>
+      <div class="deepdive-content">
+        <h1>From upper bounds to predictions: benchmark-tested COMSOL modeling of lead-free perovskite solar cells</h1>
+      </div>
+      <div class="paper-meta">
+        <span>First Author</span>
+        <span>3D COMSOL Multiphysics</span>
+        <span>Interface Traps &amp; Thermionic Emission</span>
+        <span>Mobile Ionic Drift–Diffusion</span>
+        <span>Transfer-Matrix Optics</span>
+      </div>
+    </header>
+
+    <article class="deepdive-content">
+      <div class="paper-actions">
+        <a class="button button-dark" href="mailto:mohiuddinhigherstudiesinfo@gmail.com?subject=Preprint%20request%3A%20Benchmark-Tested%20COMSOL%20Device%20Modeling">Request Preprint via Email ↗</a>
+        <a class="button button-quiet" href="../../publications/">View Publication List ↗</a>
+      </div>
+
+      <div class="peer-review-banner">
+        <strong>Peer-Review Notice:</strong> The full manuscript is withheld from public download while undergoing revision at <em>Progress in Photovoltaics: Research and Applications</em> (Wiley). Key quantitative benchmarks and figures are highlighted below; prospective PhD advisors may request the manuscript via email.
+      </div>
+
+      <div class="paper-abstract">
+        <p><strong>Why it matters.</strong> Most device simulations of lead-free perovskites report idealized 20–30% efficiencies even when real bismuth-based cells reach 1–6%. Rather than optimizing free parameters, this work builds a falsifiable 3D COMSOL Multiphysics protocol—fitting only a single interface trap density (N<sub>it</sub>) to measured V<sub>oc</sub>, testing out-of-sample predictions against blind devices, and using independent observables (ideality factor, scaffold geometry, and ionic hysteresis) to separate predictive mechanisms from failed hypotheses.</p>
+      </div>
+
+      <div class="highlight-grid highlight-grid-4">
+        <div class="highlight"><strong>1 Fitted Param</strong><span>Interface trap density Nᵢₜ fixed to Vₒ𝒸; Jₛ𝒸, FF &amp; PCE predicted</span></div>
+        <div class="highlight"><strong>2.57% vs 2.51%</strong><span>Out-of-sample PCE prediction on blind Igbari Cs₂AgBiBr₆ cell</span></div>
+        <div class="highlight"><strong>n = 1.0 vs 2.7</strong><span>Ideality-factor falsification of interface limit in Cu₂AgBiI₆</span></div>
+        <div class="highlight"><strong>10¹⁷ cm⁻³</strong><span>Mobile-ion bulk field screening &amp; scan-rate J–V hysteresis</span></div>
+      </div>
+
+      <figure class="paper-figure figure-dark">
+        <button class="image-button" type="button" data-lightbox="../../assets/figures/comsol-graphical-abstract.png" data-caption="Graphical summary: 3D unit cell with thermionic heterojunctions, interface traps, mobile ions, blind out-of-sample validation (2.57% vs 2.51%), and ideality-factor falsification.">
+          <img src="../../assets/figures/comsol-graphical-abstract.png" alt="Graphical summary of the 3D COMSOL lead-free perovskite validation study" loading="lazy">
+          <span class="zoom-label">Click to enlarge ↗</span>
+        </button>
+        <figcaption><strong>Graphical Summary.</strong> Single-parameter interface calibration, out-of-sample Cs₂AgBiBr₆ verification, mobile-ion bulk field screening, and mechanism falsification in Cu₂AgBiI₆.</figcaption>
+      </figure>
+
+      <h2>Validation Protocol, Calibration &amp; Falsification</h2>
+      <p>The 3D model couples device-specific transfer-matrix optical generation G(z) with thermionic emission, Shockley–Read–Hall interface recombination, and mobile ionic charge confined to the absorber. After calibrating on Greul et al. (reproducing reverse-scan J<sub>sc</sub>, FF, and PCE within 0.03 mA cm⁻², 0.03, and 0.1% absolute, and isolating the voltage loss at the spiro-OMeTAD/absorber junction), the fixed protocol predicts an independently fabricated Cs₂AgBiBr₆ cell (Igbari et al.) at 2.57% against 2.51% measured, while rejecting interface-dominated loss in Cu₂AgBiI₆ (Pai et al.) via its 1.0 vs. 2.7 ideality-factor mismatch.</p>
+
+      <figure class="paper-figure">
+        <button class="image-button" type="button" data-lightbox="../../assets/figures/comsol-protocol.png" data-caption="Figure 1: (a) 3D device stack, (b) pre-registered single-parameter validation protocol, and (c) calibration, blind test, and falsification outcomes.">
+          <img src="../../assets/figures/comsol-protocol.png" alt="3D COMSOL model stack, validation protocol, and benchmark summary" loading="lazy">
+          <span class="zoom-label">Click to enlarge ↗</span>
+        </button>
+        <figcaption><strong>Figure 1.</strong> (a) Three-dimensional unit cell with interface traps (crosses), mobile ions (plus signs), and TMM optics; (b) validation workflow; (c) role and outcome across all three experimental benchmarks.</figcaption>
+      </figure>
+
+      <div class="figure-pair">
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/comsol-greul-calibration.png" data-caption="Figure 2: Calibration on Greul Cs2AgBiBr6 cell identifying spiro-OMeTAD interface traps as the Voc bottleneck and mapping thickness/lifetime uncertainty.">
+            <img src="../../assets/figures/comsol-greul-calibration.png" alt="Greul Cs2AgBiBr6 calibration and interface trap localization" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 2.</strong> Greul Cs₂AgBiBr₆ calibration: isolating traps to one interface at a time locates V<sub>oc</sub> loss at spiro-OMeTAD/absorber, while thickness and lifetime span the uncertainty band.</figcaption>
+        </figure>
+
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/comsol-pai-falsification.png" data-caption="Figure 4: Falsification test on Pai Cu2AgBiI6 cell showing simulated ideality factor n = 1.0 versus measured n = 2.7.">
+            <img src="../../assets/figures/comsol-pai-falsification.png" alt="Falsification test on Cu2AgBiI6 via ideality factor" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 4.</strong> Mechanism falsification on Cu₂AgBiI₆: fitting V<sub>oc</sub> predicts an ideality factor of n = 1.00 (1.12 with ions) against 2.7 measured, ruling out interface recombination as dominant.</figcaption>
+        </figure>
+      </div>
+
+      <h2>3D Mesoporous Scaffold, Mobile Ions &amp; Design Rules</h2>
+      <p>Resolving the 28 nm mesoporous TiO₂ pillar array explicitly in 3D collapses predicted J<sub>sc</sub> eight- to tenfold because diffusion through an 800 nm infiltrated pillar network cannot sustain 3.93 mA cm⁻², constraining the real morphology. Including mobile ions at 10¹⁷ cm⁻³ screens the bulk electric field into Debye layers, reproduces reverse–forward J–V hysteresis shapes at 0.1 V s⁻¹, and yields quantitative design rules separating trap-limited absorbers (FASnI₃, Cu₂AgBiI₆) from contact-alignment-limited ones (BaZrS₃, Cs₂AgBiBr₆).</p>
+
+      <div class="figure-pair">
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/comsol-scaffold.png" data-caption="Figure 5: Explicitly resolved 3D mesoporous TiO2 pillar array and hole diffusion length dependence of short-circuit current.">
+            <img src="../../assets/figures/comsol-scaffold.png" alt="Resolved 3D mesoporous TiO2 scaffold geometry and collection vs diffusion length" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 5.</strong> Resolved 3D mesoporous TiO₂ scaffold geometry and J<sub>sc</sub> versus hole diffusion length compared with planar-equivalent and experimental collection.</figcaption>
+        </figure>
+
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/comsol-hysteresis.png" data-caption="Figure 7: Time-dependent mobile-ion J-V hysteresis loop at 0.1 V/s, scan-rate hysteresis index, and 1.2 V forward-bias relaxation.">
+            <img src="../../assets/figures/comsol-hysteresis.png" alt="Time-dependent mobile-ion J-V hysteresis and scan rate dependence" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 7.</strong> Transient mobile-ion reverse/forward scans at 0.1 V s⁻¹, scan-rate dependence of the hysteresis index, and current relaxation under 1.2 V bias.</figcaption>
+        </figure>
+      </div>
+
+      <figure class="paper-figure">
+        <button class="image-button" type="button" data-lightbox="../../assets/figures/comsol-design-rules.png" data-caption="Figure 8: Efficiency across four lead-free absorbers (FASnI3, BaZrS3, Cs2AgBiBr6, Cu2AgBiI6) as a function of interface trap density Nit, band-aligned contacts, and mobile ions.">
+          <img src="../../assets/figures/comsol-design-rules.png" alt="Design rules comparing efficiency across four lead-free perovskite absorbers" loading="lazy">
+          <span class="zoom-label">Click to enlarge ↗</span>
+        </button>
+        <figcaption><strong>Figure 8.</strong> Unified comparison across FASnI₃, BaZrS₃, Cs₂AgBiBr₆, and Cu₂AgBiI₆ showing how interface traps, contact band alignment, and mobile ions set realistic performance ceilings.</figcaption>
+      </figure>
+
+      <p class="section-note">Citation: M. Mohiuddin and A. Kabir, “From Upper Bounds to Predictions: Benchmark-Tested COMSOL Device Modeling of Lead-Free Perovskite Solar Cells with Interface Traps and Mobile Ions,” in revision at <em>Progress in Photovoltaics: Research and Applications</em> (Wiley).</p>
+
+      <nav class="project-pager" aria-label="Study navigation">
+        <a href="../mos2-gw-bse/">← Previous: Monolayer 2H-MoS₂ (G₀W₀+BSE)</a>
+        <a href="../">All Research Projects</a>
+        <a href="../ml-screening/">Next: Conformal Prediction ML →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 Md. Mohiuddin</span>
+      <span>Lead-free photovoltaics · 3D COMSOL</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close enlarged figure">×</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+  </div>
+  <script src="../../js/site.js"></script>
+</body>
+</html>

@@ -1,18 +1,134 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Research notes on conformal prediction and machine-learning-assisted bandgap screening in oxide double perovskites."><title>Reliable Bandgap Screening | Md. Mohiuddin</title><link rel="stylesheet" href="../../css/style.css"></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Uncertainty-aware machine learning for photovoltaic band-gap screening of oxide double perovskites through Mondrian conformal prediction.">
+  <title>Conformal Prediction ML Screening | Md. Mohiuddin</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
 <body>
-  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="../../"><span class="brand-mark">MM</span><span class="brand-name">Mohiuddin<span class="brand-dot">.</span></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open navigation</b></button><nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="../../#research">Research</a><a href="../../#publications">Publications</a><a href="../../gallery/">Photo gallery</a><a href="../../cv/">CV</a><a class="nav-contact" href="../../#contact">Get in touch <span>↗</span></a></nav></div></header>
+  <div class="site-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../../"><span class="brand-mark">MM</span><span class="brand-name">Mohiuddin<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open navigation</b></button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../../">Overview</a>
+        <a class="is-active" href="../">Research</a>
+        <a href="../../publications/">Publications</a>
+        <a href="../../cv/">CV</a>
+        <a href="../../academic-life/">Academic Life</a>
+        <a class="nav-contact" href="../../#contact">Get in touch <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
   <main class="subpage-container">
-    <a class="back-link" href="../../#publications">← Back to publications</a>
-    <header class="subpage-header"><p class="eyebrow"><span class="eyebrow-line"></span>Under review · Machine Learning: Science and Technology</p><div class="deepdive-content"><h1>Conformal prediction quantifies the reliability limits of machine-learned bandgap screening</h1></div><div class="paper-meta"><span>First author</span><span>Materials informatics</span><span>Uncertainty-aware ML</span><span>Oxide double perovskites</span></div></header>
+    <a class="back-link" href="../">← Back to all research</a>
+    <header class="subpage-header">
+      <p class="eyebrow"><span class="eyebrow-line"></span>Under Peer Review · Journal of Chemical Information and Modeling (ACS)</p>
+      <div class="deepdive-content">
+        <h1>Uncertainty-aware machine learning for photovoltaic band-gap screening of oxide double perovskites through conformal prediction</h1>
+      </div>
+      <div class="paper-meta">
+        <span>First Author</span>
+        <span>6,295 DFT Labels (4 Databases + OPTIMADE)</span>
+        <span>Stacked GBDT Ensemble</span>
+        <span>Mondrian CV+ Conformal Prediction</span>
+      </div>
+    </header>
+
     <article class="deepdive-content">
-      <div class="paper-abstract"><p><strong>Why it matters.</strong> A fast prediction is only useful when its uncertainty is visible. This project studies how conformal prediction can turn machine-learned bandgap screening into a more honest prioritization tool for expensive DFT calculations and eventual experiments.</p></div>
-      <h2>The research question</h2><p>When a model screens a large crystal dataset, how can we tell which predictions are reliable enough to guide the next calculation or synthesis step?</p>
-      <h3>Working approach</h3><ul><li>Build structural and compositional descriptors with pymatgen and Materials Project data.</li><li>Compare supervised learners including linear models, KNN, and XGBoost.</li><li>Use conformal prediction to attach empirical reliability bounds to bandgap estimates.</li><li>Prioritize candidates by both predicted property and uncertainty rather than by a point estimate alone.</li></ul>
-      <div class="highlight-grid"><div class="highlight"><strong>01</strong><span>prediction should include its uncertainty</span></div><div class="highlight"><strong>DFT</strong><span>expensive calculations stay in the loop</span></div><div class="highlight"><strong>ML</strong><span>used for prioritization, not replacement</span></div></div>
-      <h2>Where it fits</h2><p>This work extends my computational materials practice from individual compounds toward search. The aim is a workflow that helps decide where a calculation or experiment is worth the time, while keeping the reliability limits visible to the researcher.</p><div class="paper-actions"><a class="button button-dark" href="../../#contact">Discuss the project <span>↗</span></a><a class="button button-quiet" href="../../assets/papers/mg3-paper.pdf" target="_blank">See the DFT foundation <span>↗</span></a></div><p class="section-note">The manuscript is under review. Figures and final links will be added when the public version is available.</p>
+      <div class="paper-actions">
+        <a class="button button-dark" href="mailto:mohiuddinhigherstudiesinfo@gmail.com?subject=Preprint%20request%3A%20Conformal%20Prediction%20Oxide%20Double%20Perovskites">Request Preprint via Email ↗</a>
+        <a class="button button-quiet" href="../../publications/">View Publication List ↗</a>
+      </div>
+
+      <div class="peer-review-banner">
+        <strong>Peer-Review Notice:</strong> The manuscript is currently under peer review at <em>Journal of Chemical Information and Modeling</em> (ACS) and is withheld from public download. Key figures and findings are presented below; prospective PhD advisors may request the preprint via email.
+      </div>
+
+      <div class="paper-abstract">
+        <p><strong>Why it matters.</strong> High-throughput machine-learning screens typically rank materials using point predictions without asking whether prediction uncertainty is narrower than the target physical window. Wrapping a stacked gradient-boosted ensemble (trained on 6,295 ground-state oxide double-perovskite band gaps merged across MP, OQMD, JARVIS, AFLOW, and OPTIMADE) in Mondrian CV+ conformal prediction maintains 90% empirical coverage—but reveals that 90% intervals span 2.5–3.7× the 0.6 eV photovoltaic window because source DFT databases disagree by 0.458 eV on average.</p>
+      </div>
+
+      <div class="highlight-grid highlight-grid-4">
+        <div class="highlight"><strong>6,295</strong><span>Deduplicated ground-state DFT band gaps across 4 databases</span></div>
+        <div class="highlight"><strong>0.303 eV</strong><span>Ensemble MAE (+0.012 eV on unseen B-site chemistry)</span></div>
+        <div class="highlight"><strong>90.0–91.2%</strong><span>Empirical Mondrian coverage across random &amp; Sr₂ holdouts</span></div>
+        <div class="highlight"><strong>0.458 eV</strong><span>Inter-database label limit (2.1–3.4× candidate enrichment)</span></div>
+      </div>
+
+      <h2>Pipeline, Generalization &amp; Empirical Coverage</h2>
+      <p>After ground-state deduplication (E<sub>hull</sub>) across four major DFT repositories, 55 VIF-pruned composition and database-provenance descriptors feed a CatBoost/XGBoost/LightGBM → Ridge stacking ensemble wrapped in class-conditional (Mondrian) CV+ conformal prediction. In grouped 10-fold cross-validation by unordered B-site element pairs, predicting completely unseen B-site chemistries incurs only +0.012 eV additional MAE over random splits.</p>
+
+      <figure class="paper-figure">
+        <button class="image-button" type="button" data-lightbox="../../assets/figures/ml-workflow.png" data-caption="Figure 1: End-to-end pipeline merging four DFT databases + OPTIMADE, ground-state deduplication, VIF-pruned descriptors, stacked GBDT, and Mondrian CV+ conformal screening.">
+          <img src="../../assets/figures/ml-workflow.png" alt="Conformal prediction screening workflow across four DFT databases" loading="lazy">
+          <span class="zoom-label">Click to enlarge ↗</span>
+        </button>
+        <figcaption><strong>Figure 1.</strong> Screening pipeline from multi-database ground-state deduplication (6,295 entries) through stacked gradient-boosted trees and Mondrian CV+ conformal calibration to 104 database-novel Sr₂BB′O₆ candidates.</figcaption>
+      </figure>
+
+      <figure class="paper-figure">
+        <button class="image-button" type="button" data-lightbox="../../assets/figures/ml-parity.png" data-caption="Figure 2: Parity plots with 90% CV+ conformal intervals achieving 91.2% coverage on the held-out test set (MAE = 0.303 eV) and 90.0% on the Sr2BB'O6 holdout (MAE = 0.390 eV).">
+          <img src="../../assets/figures/ml-parity.png" alt="Parity plots and 90% conformal coverage on held-out test and Sr2 holdout sets" loading="lazy">
+          <span class="zoom-label">Click to enlarge ↗</span>
+        </button>
+        <figcaption><strong>Figure 2.</strong> Parity plots and 90% CV+ conformal intervals demonstrating calibrated coverage on both the random held-out split (n = 857, 91.2% coverage) and the Sr₂BB′O₆ identity holdout (n = 582, 90.0% coverage).</figcaption>
+      </figure>
+
+      <h2>Why Label Provenance—Not the Model—Limits Candidate Selection</h2>
+      <p>Class-conditional Mondrian calibration reveals that closed-shell (d⁰/d¹⁰) oxides require wider 90% intervals than open-shell oxides, and every single one of the 104 database-novel candidates spans beyond the 0.6 eV PV window (1.2–1.8 eV). Switching the database provenance descriptor from OQMD to Materials Project shifts per-candidate predictions by up to 0.7 eV and doubles Tier-A1 counts from 12 to 26—proving the pipeline is a validated ranking tool (2.1–3.4× enrichment) that requires higher-fidelity labels before autonomous selection.</p>
+
+      <div class="figure-pair">
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/ml-mondrian-widths.png" data-caption="Figure 4: 90% Mondrian interval widths for closed-shell vs open-shell oxides compared with the 0.6 eV photovoltaic window width.">
+            <img src="../../assets/figures/ml-mondrian-widths.png" alt="90% Mondrian interval widths vs 0.6 eV PV window" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 4.</strong> Mondrian 90% interval widths by electronic class compared to the 0.6 eV PV target window, revealing wider epistemic uncertainty in closed-shell oxides.</figcaption>
+        </figure>
+
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/ml-tier-a1-forest.png" data-caption="Figure 5: Audit-corrected 90% Mondrian intervals for the twelve Tier-A1 novel Sr2BB'O6 candidates against the shaded 1.2-1.8 eV PV window.">
+            <img src="../../assets/figures/ml-tier-a1-forest.png" alt="90% Mondrian intervals for 12 Tier-A1 novel Sr2BB'O6 candidates" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 5.</strong> All twelve Tier-A1 novel candidates carry 90% Mondrian intervals spanning across the 1.2–1.8 eV PV window, preventing point-prediction false confidence.</figcaption>
+        </figure>
+      </div>
+
+      <figure class="paper-figure">
+        <button class="image-button" type="button" data-lightbox="../../assets/figures/ml-provenance-shift.png" data-caption="Figure 6: Sensitivity of Tier-A1 candidate counts and per-candidate band-gap predictions to switching DFT database provenance convention.">
+          <img src="../../assets/figures/ml-provenance-shift.png" alt="Sensitivity of band-gap screening to DFT database provenance convention" loading="lazy">
+          <span class="zoom-label">Click to enlarge ↗</span>
+        </button>
+        <figcaption><strong>Figure 6.</strong> Switching database provenance convention from OQMD to MP shifts individual predictions by up to 0.7 eV and doubles Tier-A1 counts, isolating label harmonization as the fundamental bottleneck.</figcaption>
+      </figure>
+
+      <p class="section-note">Citation: M. Mohiuddin, A. Kabir, and J. Ferdousi, “Uncertainty-aware machine learning for photovoltaic band-gap screening of oxide double perovskites through conformal prediction,” under peer review at <em>Journal of Chemical Information and Modeling</em> (American Chemical Society).</p>
+
+      <nav class="project-pager" aria-label="Study navigation">
+        <a href="../comsol-solar-cells/">← Previous: 3D COMSOL Solar Cells</a>
+        <a href="../">All Research Projects</a>
+        <a href="../sr2prsb06/">Next: Sr₂PrSbO₆ UV-C Detector →</a>
+      </nav>
     </article>
   </main>
-  <footer class="site-footer"><div class="container footer-wrap"><span>© 2026 Md. Mohiuddin</span><span>Materials informatics</span><a href="../../#top">Back to top ↑</a></div></footer><script src="../../js/site.js"></script>
-</body></html>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 Md. Mohiuddin</span>
+      <span>Uncertainty-Aware Materials Informatics · JCIM</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close enlarged figure">×</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+  </div>
+  <script src="../../js/site.js"></script>
+</body>
+</html>

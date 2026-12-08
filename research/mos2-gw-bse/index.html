@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quasiparticle band structure, BSE excitons, and spin-orbit coupling in monolayer 2H-MoS2 from first principles using Quantum ESPRESSO and BerkeleyGW.">
+  <title>Monolayer 2H-MoS₂ (G₀W₀ + BSE + SOC) | Md. Mohiuddin</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <div class="site-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../../"><span class="brand-mark">MM</span><span class="brand-name">Mohiuddin<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open navigation</b></button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../../">Overview</a>
+        <a class="is-active" href="../">Research</a>
+        <a href="../../publications/">Publications</a>
+        <a href="../../cv/">CV</a>
+        <a href="../../academic-life/">Academic Life</a>
+        <a class="nav-contact" href="../../#contact">Get in touch <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="subpage-container">
+    <a class="back-link" href="../">← Back to all research</a>
+    <header class="subpage-header">
+      <p class="eyebrow"><span class="eyebrow-line"></span>Many-Body Perturbation Theory · Manuscript in Peer-Review Pipeline</p>
+      <div class="deepdive-content">
+        <h1>Quasiparticle band structure, excitonic absorption, and spin–orbit coupling in monolayer 2H-MoS₂</h1>
+      </div>
+      <div class="paper-meta">
+        <span>Sole Author</span>
+        <span>Quantum ESPRESSO</span>
+        <span>BerkeleyGW</span>
+        <span>Full-Spinor G₀W₀+SOC</span>
+        <span>Tamm–Dancoff BSE</span>
+        <span>NNS + 2D Slab Truncation</span>
+      </div>
+    </header>
+
+    <article class="deepdive-content">
+      <div class="paper-actions">
+        <a class="button button-dark" href="https://github.com/mohiuddinsciencelover-glitch/MoS2-GW-BSE-Data" target="_blank" rel="noreferrer">Open Convergence &amp; Data Archive (GitHub) ↗</a>
+        <a class="button button-quiet" href="mailto:mohiuddinhigherstudiesinfo@gmail.com?subject=Inquiry%20regarding%20Monolayer%20MoS2%20GW-BSE%20Study">Inquire via Email ↗</a>
+      </div>
+
+      <div class="peer-review-banner">
+        <strong>Manuscript &amp; Peer-Review Notice:</strong> The technical manuscript is withheld from public download during peer review. All key results, convergence figures, and the public input/output dataset archive on GitHub are presented openly below.
+      </div>
+
+      <div class="paper-abstract">
+        <p><strong>Project Origin &amp; Scientific Guidance:</strong> Initiated and refined through ongoing scientific discussions and correspondence with <strong>Prof. Li Yang</strong> (Albert Gordon Hill Professor of Physics, Washington University in St. Louis), sharing intermediate DFT, hybrid, G₀W₀, and GW+BSE results and incorporating his physical feedback on non-uniform neck subsampling (NNS), quasiparticle convergence, 1/Nₖ excitonic extrapolation, and spin–orbit physics in 2D transition-metal dichalcogenides.</p>
+      </div>
+
+      <div class="highlight-grid highlight-grid-4">
+        <div class="highlight"><strong>2.45 eV</strong><span>Full-spinor G₀W₀+SOC direct K→K gap (+0.85 eV over PBE)</span></div>
+        <div class="highlight"><strong>154 / 10 meV</strong><span>Exchange-enhanced K-valley valence &amp; conduction SOC splittings</span></div>
+        <div class="highlight"><strong>0.60 eV</strong><span>Continuum-extrapolated (1/Nₖ → 0) 2D exciton binding energy</span></div>
+        <div class="highlight"><strong>10.4 Å</strong><span>2D Wannier–Mott A-exciton RMS radius (A: 1.85 eV, B: 2.00 eV)</span></div>
+      </div>
+
+      <h2>Electronic Structure Across Four Theoretical Levels</h2>
+      <p>Reduced dielectric screening in atomically thin 2H-MoS₂ causes semilocal DFT (PBE) to underestimate the quasiparticle band gap by nearly 0.85 eV while empirical hybrid functionals (HSE06, PBE0) cannot simultaneously match the momentum-dependent 2D self-energy screening and valley ordering. Using Quantum ESPRESSO and BerkeleyGW with 2D slab Coulomb truncation and NNS Brillouin-zone sampling, I benchmarked PBE, HSE06/PBE0, scalar G₀W₀/BSE, and full-spinor G₀W₀+SOC/BSE+SOC.</p>
+
+      <div class="figure-pair">
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/mos2-fatbands.png" data-caption="Orbital-projected PBE fatbands of relaxed monolayer 2H-MoS2 highlighting Mo d_z2, Mo d_xy/d_x2-y2, Mo d_xz/d_yz, and S p character across Gamma-M-K-Gamma.">
+            <img src="../../assets/figures/mos2-fatbands.png" alt="Orbital-projected fatbands of monolayer 2H-MoS2" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 1.</strong> Orbital-projected fatbands showing dominant in-plane Mo d<sub>xy</sub>/d<sub>x²−y²</sub> states at the direct K-valley edges versus out-of-plane Mo d<sub>z²</sub> and S p character near Γ.</figcaption>
+        </figure>
+
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/mos2-gw-bands-soc.png" data-caption="Comparison of PBE+SOC (dashed) and full-spinor G0W0@PBE+SOC (solid blue) quasiparticle band structures for monolayer 2H-MoS2.">
+            <img src="../../assets/figures/mos2-gw-bands-soc.png" alt="PBE+SOC vs G0W0+SOC band structure of monolayer 2H-MoS2" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 2.</strong> Full-spinor G₀W₀+SOC@PBE quasiparticle bands open the direct K→K gap from 1.598 eV to 2.447 eV and enhance valence/conduction K-valley SOC splittings from 148.1/3.0 meV to 154.1/10.0 meV.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Excitonic Absorption, Continuum Extrapolation &amp; Real-Space Wavefunctions</h2>
+      <p>Solving the Bethe–Salpeter equation (BSE) in the Tamm–Dancoff approximation with Hybertsen–Louie generalized plasmon-pole (HL-GPP) screening captures strongly bound 2D excitons well below the 2.45 eV quasiparticle continuum. Asymptotic 1/Nₖ → 0 extrapolation across NNS-accelerated meshes recovers continuum-limit A and B excitonic resonances at 1.851 eV and 2.001 eV (Δ<sub>AB</sub> = 150.0 meV) and resolves an intrinsic dark–bright A-exciton splitting of ~14.96 meV.</p>
+
+      <div class="figure-pair">
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/mos2-bse-absorption-soc.png" data-caption="Full-spinor SOC GW-IPA (dashed) versus GW+BSE (solid teal) 2D sheet absorbance of monolayer MoS2 on a 36x36x1 NNS grid.">
+            <img src="../../assets/figures/mos2-bse-absorption-soc.png" alt="GW+BSE vs GW-IPA optical absorption spectrum of monolayer MoS2" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 3.</strong> Full-spinor GW+BSE sheet absorbance versus non-interacting GW-IPA, showing strong excitonic oscillator strength transfer below the 2.45 eV quasiparticle edge.</figcaption>
+        </figure>
+
+        <figure class="paper-figure">
+          <button class="image-button" type="button" data-lightbox="../../assets/figures/mos2-bse-kconv-soc.png" data-caption="Asymptotic 1/Nk continuum extrapolation of spinor BSE bright A and B exciton peak energies across NNS meshes.">
+            <img src="../../assets/figures/mos2-bse-kconv-soc.png" alt="1/Nk continuum extrapolation of A and B excitons in monolayer MoS2" loading="lazy">
+            <span class="zoom-label">Enlarge ↗</span>
+          </button>
+          <figcaption><strong>Figure 4.</strong> Clean linear 1/Nₖ scaling across NNS fine k-grids extrapolates to E<sub>A</sub>(∞) = 1.851 eV and E<sub>B</sub>(∞) = 2.001 eV with binding energy E<sub>b</sub>(∞) = 0.599 eV.</figcaption>
+        </figure>
+      </div>
+
+      <figure class="paper-figure figure-dark">
+        <button class="image-button" type="button" data-lightbox="../../assets/figures/mos2-exciton-wavefunction.png" data-caption="Real-space electron probability density |Psi(r_e; r_h)|^2 for the full-spinor A exciton in monolayer 2H-MoS2 with the hole pinned on a Mo site (r_rms = 10.4 A).">
+          <img src="../../assets/figures/mos2-exciton-wavefunction.png" alt="Real-space 2D Wannier-Mott A-exciton probability density on monolayer MoS2 lattice" loading="lazy">
+          <span class="zoom-label">Click to enlarge ↗</span>
+        </button>
+        <figcaption><strong>Figure 5.</strong> Real-space electron probability density |Ψ(<strong>r</strong><sub>e</sub>; <strong>r</strong><sub>h</sub>)|² projected onto the Mo plane with the hole fixed at a Mo atom, revealing classic 2D Wannier–Mott character spanning multiple unit cells (r<sub>rms</sub> = 10.4 Å).</figcaption>
+      </figure>
+
+      <p class="section-note">Open Data Archive: All relaxed structures, Quantum ESPRESSO &amp; BerkeleyGW input/output files, and convergence datasets are publicly archived at <a href="https://github.com/mohiuddinsciencelover-glitch/MoS2-GW-BSE-Data" target="_blank" rel="noreferrer">github.com/mohiuddinsciencelover-glitch/MoS2-GW-BSE-Data ↗</a>.</p>
+
+      <nav class="project-pager" aria-label="Study navigation">
+        <a href="../mg3zbr3/">← Previous: Mg₃ZBr₃ PIN Photodiodes</a>
+        <a href="../">All Research Projects</a>
+        <a href="../comsol-solar-cells/">Next: 3D COMSOL Solar Cells →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 Md. Mohiuddin</span>
+      <span>Monolayer 2H-MoS₂ · G₀W₀ + BSE + SOC</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close enlarged figure">×</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+  </div>
+  <script src="../../js/site.js"></script>
+</body>
+</html>

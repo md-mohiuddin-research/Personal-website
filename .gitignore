@@ -1,0 +1,14 @@
+# Local backups & LaTeX build sources
+_backup_v1/
+_cv_src/
+
+# Raw / unpublished manuscripts & duplicate local archives (never deploy publicly)
+Research_paper_and_Figures/
+Photo_Gallery/
+Profile/
+Conference/
+Fall_27_US_CV.pdf
+Updated_CV.pdf
+assets/papers/COMSOL_SOLAR_Cell_Paper/
+assets/papers/ML_Paper/
+assets/papers/MoS2_Project/
